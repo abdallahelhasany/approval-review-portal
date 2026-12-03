@@ -21,6 +21,6 @@
             <button class="btn" type="submit" style="width:100%">Sign in</button>
         </form>
     </div>
-    <p class="muted small" style="text-align:center;margin-top:16px">Demo accounts: admin@approvals.test, sara@approvals.test, omar@approvals.test, youssef@approvals.test. Password: password</p>
+    <p class="demo-note">Demo accounts: <code>admin@approvals.test</code>, <code>sara@approvals.test</code>, <code>omar@approvals.test</code>, <code>youssef@approvals.test</code><br>Password: <code>password</code></p>
 </div>
 @endsection
